@@ -16,10 +16,10 @@ const config: Config = {
   },
 
   url: 'https://tuandung222.github.io',
-  baseUrl: '/google-turbo-quant/',
+  baseUrl: '/turboquant-internals-lectures/',
 
   organizationName: 'tuandung222',
-  projectName: 'google-turbo-quant',
+  projectName: 'turboquant-internals-lectures',
 
   onBrokenLinks: 'warn',
 
@@ -45,7 +45,7 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
           editUrl:
-            'https://github.com/tuandung222/google-turbo-quant/tree/main/',
+            'https://github.com/tuandung222/turboquant-internals-lectures/tree/main/',
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },
